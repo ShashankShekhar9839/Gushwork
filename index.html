@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+
+  </head>
+
+  <body>
+    <!-- header done here -->
+    <header class="header">
+      <div class="header-content">
+        <img src="./assets/logo.png" class="logo-image" />
+        <ul class="nav-links">
+          <li class="link">About us</li>
+          <li class="link">Products</li>
+          <button class="contact-btn">Contact Us</button>
+        </ul>
+        <div class="mobile-menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- hero section starts here -->
+
+    <main class="main">
+      <section class="hero-section">
+        <div class="slider-with-zoom">
+          <div class="custom-slider">
+            <div class="slider-container">
+              <div class="slider-track">
+                <div class="slide">
+                  <div class="image-container">
+                    <img
+                      src="../assets/product-image.jpg"
+                      alt="Product 1"
+                      class="main-image"
+                    />
+                  </div>
+                </div>
+                <div class="slide">
+                  <div class="image-container">
+                    <img
+                      src="../assets/product-image.jpg"
+                      alt="Product 2"
+                      class="main-image"
+                    />
+                  </div>
+                </div>
+                <div class="slide">
+                  <div class="image-container">
+                    <img
+                      src="../assets/product-image.jpg"
+                      alt="Product 3"
+                      class="main-image"
+                    />
+                  </div>
+                </div>
+                <div class="slide">
+                  <div class="image-container">
+                    <img
+                      src="../assets/product-image.jpg"
+                      alt="Product 4"
+                      class="main-image"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="slider-nav">
+                <button class="prev-btn" aria-label="Previous slide">
+                  &lt;
+                </button>
+                <button class="next-btn" aria-label="Next slide">&gt;</button>
+              </div>
+              <div class="slider-dots"></div>
+            </div>
+            <div id="zoom-box" class="zoom-box"></div>
+            <div class="thumbnail-preview">
+              <div class="thumbnail active" data-index="0">
+                <img src="../assets/product-image.jpg" alt="Thumbnail 1" />
+              </div>
+              <div class="thumbnail" data-index="1">
+                <img src="../assets/product-image.jpg" alt="Thumbnail 2" />
+              </div>
+              <div class="thumbnail" data-index="2">
+                <img src="../assets/product-image.jpg" alt="Thumbnail 3" />
+              </div>
+              <div class="thumbnail" data-index="3">
+                <img src="../assets/product-image.jpg" alt="Thumbnail 4" />
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-description">
+            <div>
+              <span class="certified">BIS Certified</span>
+              <span class="certified">ISO Certified</span>
+              <span class="certified">CE Certified</span>
+            </div>
+            <h1>Premium HDPE Pipes & Coils for Modern Infrastructure</h1>
+            <ul class="hero-pro">
+              <li class="hero-features">
+                <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i>
+</i></span>
+                <p>Leak Proof Fusion Joints</p>
+              </li>
+              <li class="hero-features">
+                <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i></span>
+                <p>Leak Proof Fusion Joints</p>
+              </li>
+              <li class="hero-features">
+                <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i></span>
+                <p>Leak Proof Fusion Joints</p>
+              </li>
+              <li class="hero-features">
+                <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i></span>
+                <p>Leak Proof Fusion Joints</p>
+              </li>
+              <li class="hero-features">
+                <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i></span>
+                <p>Leak Proof Fusion Joints</p>
+              </li>
+            </ul>
+
+            <div class="hero-price-container">
+              <p class="price-range">Price Range</p>
+              <span class="price">&#8377; 4,80,000 - 7,90,000</span>
+              <div class="hero-return-policy-container">
+                <span class="hero-return-policy">Shipping 6-12 days</span>
+                <span class="hero-return-policy"
+                  >Returns: If returend within 7 days</span
+                >
+              </div>
+              <span class="price-all-certified">
+                Certifications: IOS Certified, BIS Certified
+              </span>
+            </div>
+
+            <div class="hero-buttons">
+              <button
+                class="hero-quote-btn"
+                type="button"
+                aria-describedby="hero-quote-desc"
+              >
+                Get Custom Quote
+              </button>
+              <span id="hero-quote-desc" class="sr-only"
+                >Opens quote request form in a modal dialog</span
+              >
+              <button class="hero-specs-btn" type="button">
+                View Technical Specs <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- trusted section starts here -->
+
+      <section>
+        <div class="trusted">
+          <p>Trusted by Hundreds of Companies Globally</p>
+
+          <ul class="trusted-img-container">
+            <li class="trusted-img">
+              <img src="../assets//trusted-image.png" />
+            </li>
+            <li class="trusted-img">
+              <img src="../assets//trusted-image.png" />
+            </li>
+            <li class="trusted-img">
+              <img src="../assets//trusted-image.png" />
+            </li>
+            <li class="trusted-img">
+              <img src="../assets//trusted-image.png" />
+            </li>
+            <li class="trusted-img">
+              <img src="../assets//trusted-image.png" />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- technical specification section -->
+    </main>
+
+    <!-- technical specification section -->
+    <section class="tech-section">
+      <div class="technical-spec-container">
+        <p class="spec-heading">Technical specifications at a Glance</p>
+
+        <p class="tech-desc">
+          Comprehensive performance data demonstrating our commitment to quality
+          and engineering excellence.
+        </p>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>Specification</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Pipe Diameter Range</td>
+                <td>20mm to 1600mm (3/4" to 64")</td>
+              </tr>
+              <tr>
+                <td>Pressure Rating</td>
+                <td>PN 4, PN 6, PN 8, PN 10, PN 12.5, PN 16</td>
+              </tr>
+              <tr>
+                <td>Temperature Range</td>
+                <td>-40°C to +60°C (-40°F to +140°F)</td>
+              </tr>
+              <tr>
+                <td>Material Grade</td>
+                <td>PE 80, PE 100, PE 100-RC</td>
+              </tr>
+              <tr>
+                <td>Standard Compliance</td>
+                <td>IS 4984, ISO 4427, ASTM D3035</td>
+              </tr>
+              <tr>
+                <td>Joint Type</td>
+                <td>Butt Fusion, Electrofusion, Mechanical</td>
+              </tr>
+              <tr>
+                <td>Coil Length</td>
+                <td>50m, 100m, 200m (for smaller diameters)</td>
+              </tr>
+              <tr>
+                <td>Color Options</td>
+                <td>Black with Blue Stripes (Standard)</td>
+              </tr>
+              <tr>
+                <td>UV Resistance</td>
+                <td>Carbon Black 2-3% for UV Protection</td>
+              </tr>
+              <tr>
+                <td>Service Life</td>
+                <td>50+ Years (Design Life)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <button class="spec-btn">Download Full Technical Datasheet</button>
+      </div>
+    </section>
+
+    <!-- built to last -->
+
+    <section class="built-section">
+      <div class="built-container">
+        <div>
+          <p class="built-heading">Built to Last. Engineered to Perform</p>
+          <p>
+            From bulk bags to technical threads, Meera delivers precision
+            solutions for every stage of your packaging process.
+          </p>
+        </div>
+
+        <div class="built-cards-container">
+          <div class="built-card">
+            <div class="built-icon-container">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <p class="built-card-head">Superior Chemical Resistance</p>
+            <p class="built-card-content">
+              HDPE pipes resist a wide range of chemicals, acids, and alkalis.
+              Unlike metal pipes, they won't corrode, rust, or scale, ensuring
+              pure water quality and extended service life in aggressive
+              environments.
+            </p>
+          </div>
+          <div class="built-card">
+            <div class="built-icon-container">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <p class="built-card-head">Superior Chemical Resistance</p>
+            <p class="built-card-content">
+              HDPE pipes resist a wide range of chemicals, acids, and alkalis.
+              Unlike metal pipes, they won't corrode, rust, or scale, ensuring
+              pure water quality and extended service life in aggressive
+              environments.
+            </p>
+          </div>
+          <div class="built-card">
+            <div class="built-icon-container">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <p class="built-card-head">Superior Chemical Resistance</p>
+            <p class="built-card-content">
+              HDPE pipes resist a wide range of chemicals, acids, and alkalis.
+              Unlike metal pipes, they won't corrode, rust, or scale, ensuring
+              pure water quality and extended service life in aggressive
+              environments.
+            </p>
+          </div>
+          <div class="built-card">
+            <div class="built-icon-container">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <p class="built-card-head">Superior Chemical Resistance</p>
+            <p class="built-card-content">
+              HDPE pipes resist a wide range of chemicals, acids, and alkalis.
+              Unlike metal pipes, they won't corrode, rust, or scale, ensuring
+              pure water quality and extended service life in aggressive
+              environments.
+            </p>
+          </div>
+          <div class="built-card">
+            <div class="built-icon-container">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <p class="built-card-head">Superior Chemical Resistance</p>
+            <p class="built-card-content">
+              HDPE pipes resist a wide range of chemicals, acids, and alkalis.
+              Unlike metal pipes, they won't corrode, rust, or scale, ensuring
+              pure water quality and extended service life in aggressive
+              environments.
+            </p>
+          </div>
+          <div class="built-card">
+            <div class="built-icon-container">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <p class="built-card-head">Superior Chemical Resistance</p>
+            <p class="built-card-content">
+              HDPE pipes resist a wide range of chemicals, acids, and alkalis.
+              Unlike metal pipes, they won't corrode, rust, or scale, ensuring
+              pure water quality and extended service life in aggressive
+              environments.
+            </p>
+          </div>
+        </div>
+
+        <button
+          class="built-quote-btn"
+          type="button"
+          aria-describedby="built-quote-desc"
+        >
+          Request a Quote
+        </button>
+        <span id="built-quote-desc" class="sr-only"
+          >Opens quote request form in a modal dialog</span
+        >
+      </div>
+    </section>
+
+    <!-- faq section -->
+
+    <section class="faq-section">
+      <div class="faq-container">
+        <div class="faq-heading">
+          <h3><span class="heightlight">Frequently </span>Asked Questions</h3>
+        </div>
+        <div class="faq-questions">
+          <div class="faq-question-card">
+            <div class="faq-question">
+              <p class="question">
+                What is the purpose of laser cutting for sheet metal
+              </p>
+              <span><i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+            <p class="faq-ans">
+              It is designed to cut various types of sheet metal with precision,
+              allowing for intricate designs and shapes that are essential in
+              manufacturing processes.
+            </p>
+          </div>
+
+          <div class="faq-question-card">
+            <div class="faq-question">
+              <p class="question">
+                What is the purpose of laser cutting for sheet metal
+              </p>
+              <span><i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+            <p class="faq-ans">
+              It is designed to cut various types of sheet metal with precision,
+              allowing for intricate designs and shapes that are essential in
+              manufacturing processes.
+            </p>
+          </div>
+
+          <div class="faq-question-card">
+            <div class="faq-question">
+              <p class="question">
+                What is the purpose of laser cutting for sheet metal
+              </p>
+              <span><i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+            <p class="faq-ans">
+              It is designed to cut various types of sheet metal with precision,
+              allowing for intricate designs and shapes that are essential in
+              manufacturing processes.
+            </p>
+          </div>
+
+          <div class="faq-question-card">
+            <div class="faq-question">
+              <p class="question">
+                What is the purpose of laser cutting for sheet metal
+              </p>
+              <span><i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+            <p class="faq-ans">
+              It is designed to cut various types of sheet metal with precision,
+              allowing for intricate designs and shapes that are essential in
+              manufacturing processes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- email section -->
+
+    <section class="email-section">
+      <div class="email-container">
+        <div class="email-heading">
+          <p class="email-want">Want us to email the entire catalogue</p>
+          <p class="email-des">
+            Enter your email and an expert will share the catalogue with you.
+          </p>
+        </div>
+
+        <div class="email-input">
+          <input placeholder="Emai" />
+          <button>Request Catalogue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- versatile section -->
+
+    <section class="verstile-section">
+      <div class="vers-container">
+        <div class="vers-des-container">
+          <h3>Versatile Applications Across Industries</h3>
+
+          <p class="vers-des">
+            From technical textiles to packaging materials, our
+            precision-engineered machinery delivers superior performance across
+            diverse applications.
+          </p>
+        </div>
+
+        <div class="des-car-btn">
+          <button><i class="fa-solid fa-arrow-left"></i></button>
+          <button><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="vers-img-carousel">
+        <div class="vers-card">
+          <div class="vers-text">
+            <p class="vers-card-head">Fishnet Manufacturing</p>
+            <p class="vers-card-des">
+              High-performance twisting solutions for packaging yarn, strapping
+              materials, and reinforcement threads used in modern packaging
+              applications.
+            </p>
+          </div>
+        </div>
+
+        <div class="vers-card">
+          <div class="vers-text">
+            <p class="vers-card-head">Fishnet Manufacturing</p>
+            <p class="vers-card-des">
+              High-performance twisting solutions for packaging yarn, strapping
+              materials, and reinforcement threads used in modern packaging
+              applications.
+            </p>
+          </div>
+        </div>
+
+        <div class="vers-card">
+          <div class="vers-text">
+            <p class="vers-card-head">Fishnet Manufacturing</p>
+            <p class="vers-card-des">
+              High-performance twisting solutions for packaging yarn, strapping
+              materials, and reinforcement threads used in modern packaging
+              applications.
+            </p>
+          </div>
+        </div>
+
+        <div class="vers-card">
+          <div class="vers-text">
+            <p class="vers-card-head">Fishnet Manufacturing</p>
+            <p class="vers-card-des">
+              High-performance twisting solutions for packaging yarn, strapping
+              materials, and reinforcement threads used in modern packaging
+              applications.
+            </p>
+          </div>
+        </div>
+
+        <div class="vers-card">
+          <div class="vers-text">
+            <p class="vers-card-head">Fishnet Manufacturing</p>
+            <p class="vers-card-des">
+              High-performance twisting solutions for packaging yarn, strapping
+              materials, and reinforcement threads used in modern packaging
+              applications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- advance HDPE section -->
+
+    <section class="hdpe-section">
+      <div class="hdpe-container">
+        <div class="hdpe-text">
+          <h3>Advanced HDPE Pipe Manufacturing Process</h3>
+          <p class="hdpe-para">
+            Our state-of-the-art extrusion technology ensures consistent
+            quality, optimal material properties, and dimensional accuracy in
+            every pipe we manufacture.
+          </p>
+        </div>
+
+        <div class="hdpe-grade-section">
+          <div>
+            <ul class="hdpe-tabs">
+              <li>Raw Material</li>
+              <li>Raw Material</li>
+              <li>Raw Material</li>
+              <li>Raw Material</li>
+              <li>Raw Material</li>
+              <li>Raw Material</li>
+              <li>Raw Material</li>
+            </ul>
+          </div>
+
+          <div class="hdpe-carousel">
+            <div class="hdpe-left">
+              <p class="hdpe-left-head">High-Grade Raw Material Selection</p>
+              <p class="hdpe-left-text">
+                Vacuum sizing tanks ensure precise outer diameter while internal
+                pressure maintains perfect roundness and wall thickness
+                uniformity.
+              </p>
+
+              <ul class="hdpe-left-ul">
+                <li>
+                  <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i></span>
+                  <span>PE100 grade material</span>
+                </li>
+                <li>
+                  <span class="circle"><i class="fa-solid fa-check" style="font-size: 6px; color: white;"></i></span>
+                  <span>PE100 grade material</span>
+                </li>
+              </ul>
+            </div>
+            <div class="hdpe-right">
+              <div class="hdpe-right-image"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- performance section -->
+
+    <section class="prformance-section">
+      <div class="per-container">
+        <div class="per-text">
+          <h3>Trusted Performance. Proven Results</h3>
+          <p>
+            From innovative Two-For-One Twisters to specialized heat setting
+            machines, we deliver complete solutions for modern textile
+            manufacturing.
+          </p>
+        </div>
+      </div>
+
+      <div class="per-testimonials-container">
+        <div class="testimonial-card">
+          <div class="per-des">
+            <span class="per-quotes">“</span>
+            <p class="per-head">
+              Excellent support for specialized applications.
+            </p>
+            <p class="per-text">
+              The durability and performance of Meera's fishnet processing
+              equipment has significantly improved our marine product quality.
+              Excellent support for specialized applications.
+            </p>
+          </div>
+
+          <div class="per-user">
+            <span class="per-user-img"></span>
+            <div class="per-user-des">
+              <p class="per-user-name">Carlos Mendoza</p>
+              <p class="per-user-pos">Operations Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="per-des">
+            <span class="per-quotes">“</span>
+            <p class="per-head">
+              Excellent support for specialized applications.
+            </p>
+            <p class="per-text">
+              The durability and performance of Meera's fishnet processing
+              equipment has significantly improved our marine product quality.
+              Excellent support for specialized applications.
+            </p>
+          </div>
+
+          <div class="per-user">
+            <span class="per-user-img"></span>
+            <div class="per-user-des">
+              <p class="per-user-name">Carlos Mendoza</p>
+              <p class="per-user-pos">Operations Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="per-des">
+            <span class="per-quotes">“</span>
+            <p class="per-head">
+              Excellent support for specialized applications.
+            </p>
+            <p class="per-text">
+              The durability and performance of Meera's fishnet processing
+              equipment has significantly improved our marine product quality.
+              Excellent support for specialized applications.
+            </p>
+          </div>
+
+          <div class="per-user">
+            <span class="per-user-img"></span>
+            <div class="per-user-des">
+              <p class="per-user-name">Carlos Mendoza</p>
+              <p class="per-user-pos">Operations Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="per-des">
+            <span class="per-quotes">“</span>
+            <p class="per-head">
+              Excellent support for specialized applications.
+            </p>
+            <p class="per-text">
+              The durability and performance of Meera's fishnet processing
+              equipment has significantly improved our marine product quality.
+              Excellent support for specialized applications.
+            </p>
+          </div>
+
+          <div class="per-user">
+            <span class="per-user-img"></span>
+            <div class="per-user-des">
+              <p class="per-user-name">Carlos Mendoza</p>
+              <p class="per-user-pos">Operations Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="per-des">
+            <span class="per-quotes">“</span>
+            <p class="per-head">
+              Excellent support for specialized applications.
+            </p>
+            <p class="per-text">
+              The durability and performance of Meera's fishnet processing
+              equipment has significantly improved our marine product quality.
+              Excellent support for specialized applications.
+            </p>
+          </div>
+
+          <div class="per-user">
+            <span class="per-user-img"></span>
+            <div class="per-user-des">
+              <p class="per-user-name">Carlos Mendoza</p>
+              <p class="per-user-pos">Operations Manager</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- portfolio -->
+
+    <section class="port-section">
+      <div class="port-container">
+        <div class="port-text-head">
+          <h3>Complete Piping Solutions Portfolio</h3>
+          <p>
+            From innovative Two-For-One Twisters to specialized heat setting
+            machines, we deliver complete solutions for modern textile
+            manufacturing.
+          </p>
+        </div>
+
+        <div class="port-cards-container">
+          <div class="port-card">
+            <div class="port-text-wrapper">
+              <p class="port-heading">HDPE Fittings & Accessories</p>
+              <p class="port-text">
+                Complete range of electrofusion and butt fusion fittings,
+                including elbows, tees, reducers, and couplers for seamless pipe
+                connections.
+              </p>
+            </div>
+
+            <div class="port-asset">
+              <img class="port-img" src="../assets/port-engi.jpg" />
+              <button class="port-btn">Learn More</button>
+            </div>
+          </div>
+          <div class="port-card">
+            <div class="port-text-wrapper">
+              <p class="port-heading">HDPE Fittings & Accessories</p>
+              <p class="port-text">
+                Complete range of electrofusion and butt fusion fittings,
+                including elbows, tees, reducers, and couplers for seamless pipe
+                connections.
+              </p>
+            </div>
+
+            <div class="port-asset">
+              <img class="port-img" src="../assets/port-engi.jpg" />
+              <button class="port-btn">Learn More</button>
+            </div>
+          </div>
+          <div class="port-card">
+            <div class="port-text-wrapper">
+              <p class="port-heading">HDPE Fittings & Accessories</p>
+              <p class="port-text">
+                Complete range of electrofusion and butt fusion fittings,
+                including elbows, tees, reducers, and couplers for seamless pipe
+                connections.
+              </p>
+            </div>
+
+            <div class="port-asset">
+              <img class="port-img" src="../assets/port-engi.jpg" />
+              <button class="port-btn">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- customer support -->
+
+    <section class="customer-section">
+      <div class="customer-container">
+        <div class="customer-text">
+          <p class="cus-ques">
+            Didn't find what
+            <span class="heightlight"> you're looking for?</span>
+          </p>
+          <p class="cus-suggestion">
+            Talk to our experts for custom solutions and tailored guidence.
+          </p>
+        </div>
+        <button class="exp-btn">Talk to an Expert</button>
+      </div>
+    </section>
+
+    <!-- transform section -->
+
+    <section class="transform-section">
+      <div class="transform-container">
+        <div class="tr-left">
+          <h2>Ready to Transform Your Textile Manufacturing?</h2>
+          <p>
+            Get a personalized consultation and quote for machinery solutions
+            tailored to your specific production requirements.
+          </p>
+
+          <div>
+            <hr />
+            <p>
+              For immediate assistance, feel free to give us a direct call at
+              +91-XXX-XXX-XXXX. You can also send us a quick email at
+              <strong>@meeraind.com </strong>
+            </p>
+          </div>
+        </div>
+        <div class="tr-right">
+          <div class="tr-inputs">
+            <p>Contact Us Today</p>
+            <input placeholder="Full Name" />
+            <input placeholder="Company Name" />
+            <input placeholder="Email" />
+            <div class="phone-input-container">
+              <span>+91</span>
+              <input placeholder="Phone Number" />
+            </div>
+            <button
+              type="button"
+              class="transform-quote-btn"
+              aria-describedby="transform-quote-desc"
+            >
+              Request Custom Quote
+            </button>
+            <span id="transform-quote-desc" class="sr-only"
+              >Opens quote request form in a modal dialog</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h4 class="footer-heading">About Us</h4>
+          <p class="footer-about-text">
+            Leading manufacturer of premium HDPE pipes and industrial machinery,
+            committed to delivering innovative solutions for modern
+            infrastructure needs.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Twitter</a>
+            <a href="#" class="social-link">Facebook</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footer-list">
+            <li><a href="#">HDPE Pipes</a></li>
+            <li><a href="#">Industrial Machinery</a></li>
+            <li><a href="#">Technical Textiles</a></li>
+            <li><a href="#">Manufacturing Solutions</a></li>
+            <li><a href="#">Infrastructure Products</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-list">
+            <li><a href="#">HDPE Fittings</a></li>
+            <li><a href="#">Pipe Systems</a></li>
+            <li><a href="#">Industrial Equipment</a></li>
+            <li><a href="#">Technical Solutions</a></li>
+            <li><a href="#">Custom Products</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-contact">
+            <li>
+              <span>Email:</span>
+              <a href="mailto:info@meeraind.com">info@meeraind.com</a>
+            </li>
+            <li>
+              <span>Phone:</span>
+              <a href="tel:+91XXXXXXXXXX">+91-XXX-XXX-XXXX</a>
+            </li>
+            <li>
+              <span>Address:</span>
+              <address>123 Industrial Area, Mumbai, Maharashtra, India</address>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Meera Industries. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div
+      id="quote-modal"
+      class="modal-overlay"
+      aria-hidden="true"
+      role="dialog"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-description"
+    >
+      <div class="modal-container">
+        <div class="modal-header">
+          <h2 id="modal-title">Get Custom Quote</h2>
+          <button
+            id="modal-close-btn"
+            class="modal-close-btn"
+            aria-label="Close modal"
+            type="button"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 6L6 18M6 6L18 18"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <p id="modal-description" class="modal-description">
+            Fill out the form below and our experts will get back to you with a
+            personalized quote within 24 hours.
+          </p>
+
+          <form class="quote-form" id="quote-form" novalidate>
+            <div class="form-group">
+              <label for="full-name" class="form-label">Full Name *</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                class="form-input"
+                required
+                aria-required="true"
+                aria-describedby="full-name-error"
+              />
+              <div
+                id="full-name-error"
+                class="error-message"
+                role="alert"
+                aria-live="polite"
+              ></div>
+            </div>
+
+            <div class="form-group">
+              <label for="company-name" class="form-label">Company Name</label>
+              <input
+                type="text"
+                id="company-name"
+                name="companyName"
+                class="form-input"
+                aria-describedby="company-name-help"
+              />
+              <div id="company-name-help" class="form-help">
+                Optional - helps us provide better recommendations
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                required
+                aria-required="true"
+                aria-describedby="email-error email-help"
+              />
+              <div id="email-help" class="form-help">
+                We'll send your quote to this email address
+              </div>
+              <div
+                id="email-error"
+                class="error-message"
+                role="alert"
+                aria-live="polite"
+              ></div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label">Phone Number *</label>
+              <div class="phone-input-wrapper">
+                <span class="country-code">+91</span>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input phone-input"
+                  required
+                  aria-required="true"
+                  aria-describedby="phone-error phone-help"
+                  placeholder="Enter 10-digit number"
+                />
+              </div>
+              <div id="phone-help" class="form-help">
+                For urgent queries and quote clarifications
+              </div>
+              <div
+                id="phone-error"
+                class="error-message"
+                role="alert"
+                aria-live="polite"
+              ></div>
+            </div>
+
+            <div class="form-group">
+              <label for="product-interest" class="form-label"
+                >Product Interest</label
+              >
+              <select
+                id="product-interest"
+                name="productInterest"
+                class="form-select"
+                aria-describedby="product-help"
+              >
+                <option value="">Select a product category</option>
+                <option value="hdpe-pipes">HDPE Pipes & Coils</option>
+                <option value="fittings">HDPE Fittings & Accessories</option>
+                <option value="industrial-machinery">
+                  Industrial Machinery
+                </option>
+                <option value="technical-textiles">Technical Textiles</option>
+                <option value="custom-solutions">Custom Solutions</option>
+                <option value="other">Other</option>
+              </select>
+              <div id="product-help" class="form-help">
+                Help us prepare a more accurate quote
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity" class="form-label"
+                >Estimated Quantity</label
+              >
+              <input
+                type="text"
+                id="quantity"
+                name="quantity"
+                class="form-input"
+                placeholder="e.g., 100 meters, 50 units"
+                aria-describedby="quantity-help"
+              />
+              <div id="quantity-help" class="form-help">
+                Approximate quantity needed (optional)
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label"
+                >Additional Requirements</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                class="form-textarea"
+                rows="4"
+                placeholder="Tell us about your specific requirements, timeline, or any questions you have..."
+                aria-describedby="message-help"
+              ></textarea>
+              <div id="message-help" class="form-help">
+                Any specific requirements or questions (optional)
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-secondary" id="modal-cancel-btn">
+                Cancel
+              </button>
+              <button type="submit" class="btn-primary" id="submit-quote-btn">
+                <span class="btn-text">Request Quote</span>
+                <span class="btn-loading" aria-hidden="true">
+                  <svg
+                    class="spinner"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-dasharray="31.416"
+                      stroke-dashoffset="31.416"
+                    >
+                      <animate
+                        attributeName="stroke-dasharray"
+                        dur="2s"
+                        values="0 31.416;15.708 15.708;0 31.416"
+                        repeatCount="indefinite"
+                      />
+                      <animate
+                        attributeName="stroke-dashoffset"
+                        dur="2s"
+                        values="0;-15.708;-31.416"
+                        repeatCount="indefinite"
+                      />
+                    </circle>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
